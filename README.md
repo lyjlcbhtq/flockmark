@@ -15,7 +15,7 @@ An 80%-accurate classifier misses every chinstrap penguin. Open one original fie
 
 ## Run locally
 
-From the repository directory run `python -m http.server 8080`, then open `http://127.0.0.1:8080/`. Inference, scoring, plots and record selection run entirely in the browser. The local server serves the data and application without an internet connection. No dependencies, credentials or model downloads are required to run the app.
+On Windows, double-click `START.cmd`, then visit the address printed in its terminal. On other systems run `python -m http.server 8080 --bind 127.0.0.1` in the repository directory and open `http://127.0.0.1:8080/`. Inference, scoring, plots and record selection run entirely in the browser. The local server serves the data and application without an internet connection. No third-party dependencies, credentials or model downloads are required to run the app.
 
 ## Model and experimental design
 
